@@ -5,7 +5,7 @@ description = "Python MCP server demo inspired by the TypeScript version"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-    "mcp>=1.0.0",
+    "mcp>=1.23.0",
     "mcp-ui-server",
 ]
 authors = [
@@ -27,7 +27,7 @@ allow-direct-references = true
 
 [dependency-groups]
 dev = [
-    "pytest>=7.0.0",
+    "pytest>=9.0.3",
     "ruff>=0.1.0"
 ]
 
